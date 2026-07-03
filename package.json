@@ -1,0 +1,19 @@
+{
+  "name": "smart-rental-erp-root",
+  "version": "0.1.0",
+  "private": true,
+  "scripts": {
+    "dev": "pnpm --filter api-server dev",
+    "dev:web": "pnpm --filter @smart-rental/web dev",
+    "build": "pnpm -r build",
+    "db:generate": "pnpm --filter @smart-rental/db generate",
+    "db:push": "pnpm --filter @smart-rental/db push",
+    "db:studio": "pnpm --filter @smart-rental/db studio",
+    "lint": "pnpm -r lint",
+    "typecheck": "pnpm -r typecheck"
+  },
+  "devDependencies": {
+    "typescript": "^5.6.3",
+    "@types/node": "^22.10.2"
+  }
+}
